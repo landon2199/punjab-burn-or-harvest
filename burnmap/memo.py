@@ -14,15 +14,14 @@ SUB = ["Landon Melesky, M.S. Geography, Texas A&M University", "Prepared for Nir
 
 SECTIONS = [
     ("Summary", [
-        "About 30 % of the rice land in my 10 x 10 km block of Sangrur, roughly 2,700 of its 8,850 hectares, was burned "
-        "after the 2025 harvest. Because that estimate rests on a small check sample, the true share could reasonably be "
-        "anywhere from 20 to 47 %; the next section explains where that range comes from.",
+        "About 30 % of the rice land in my 10 x 10 km block of Sangrur, roughly 2,650 of its 8,850 hectares, was burned "
+        "after the 2025 harvest. The check sample is small, so the true share could reasonably be anywhere from 20 to 47 %.",
         "The satellite record alone shows less. Sentinel-2 imaged fresh char, the black residue left by a straw fire, on "
         "12 % of the rice land (1,028 ha). Char stays visible for only a day or two before the field is tilled, and clear "
         "images come only every few days, so many burns happen between images. The 12 % is therefore a minimum, not the "
         "total.",
         "For straw supply, this means roughly a third of the rice land in this block burned straw that could have been "
-        "collected, not a tenth. This is one block in one season, not a district figure. "
+        "collected, not an eighth. This is one block in one season, not a district figure. "
         "Percentages are of rice land.",
     ]),
     ("How confident I am", [
@@ -33,22 +32,24 @@ SECTIONS = [
         "the share of correct burned calls at 88 to 100 % (95 % confidence). If you visited ten fields the map calls "
         "burned, I would expect nine or ten to show signs of burning. The map's weakness is the opposite error: of the 24 "
         "harvested-only fields I could judge, 5 also looked burned. They had darkened, just not past my rule's threshold.",
-        "So the map catches most burns but not all of them, and the headline figure adds back the ones it missed. The "
+        "The headline figure adds back the burns the map missed. The "
         "fields the map called harvested only make up 88 % of the rice land, and in my check about one in five of them (5 "
         "of 24) had in fact burned. The 12 % the map caught plus one fifth of the remaining 88 % gives about 30 %. Because "
         "that one-in-five rests on only 24 fields, the true rate could plausibly be anywhere from 9 % to 41 %, and that is "
         "where the range of 20 to 47 % comes from.",
         "Two other satellite signals point the same way. Landsat 8 and 9 pass over on different days from Sentinel-2 and "
         "caught char on 305 more fields, which raises the minimum from 12 % to 14 %. And a burned field keeps a lasting "
-        "sign: with its straw gone, it reflects less near-infrared light than a straw-covered field for weeks afterwards. "
-        "Two to six weeks after harvest, 35 % of the rice land shows that sign. Baling also clears straw, so some of those "
+        "sign: with its straw gone, it reflects less near-infrared light than other harvested fields for weeks. Two to "
+        "six weeks after harvest, 35 % of the rice land passes my cut-off on a burn index built from red and near-infrared. "
+        "Baling also clears straw, so some of those "
         "fields were baled rather than burned, and 35 % is best read as an upper limit.",
     ]),
     ("The study block and the map (Figure 1)", [
         "To pick a block, I slid a 10 x 10 km window across Sangrur district (about 2,900 square km) in 5 km steps, giving "
-        "50 positions inside it, and counted NASA fire detections in each (Figure 1c). The study block is the window with "
-        "the second-most detections, 60, all between 13 October and 11 November 2025. The one window with more (72) is 91 % "
-        "cropland against this block's 93.5 % (Esri 2023 land cover). Figure 1d maps the three classes across the block.",
+        "50 positions inside it, and counted NASA fire detections in each (Figure 1c). I wanted many detections, so the "
+        "fire comparison has enough points, and mostly farmland, so the map is about fields, not villages and roads. The study block has the second-most detections, 60, all between 13 October and 11 November "
+        "2025, and the most cropland of the three busiest windows: 93.5 %, against 91 % for the one window with more "
+        "detections (72; Esri 2023 land cover).",
     ]),
     ("How the map tells burning from harvest (Figure 2)", [
         "After harvest a field is covered in loose straw, which is bright in the shortwave infrared (SWIR), the part of "
@@ -59,7 +60,7 @@ SECTIONS = [
         "I looked at the whole season, not only the burning weeks: every Sentinel-2 image from 1 September, while the "
         "rice was still green, to 10 December, a month after the last fire detection (Microsoft Planetary Computer; 33 "
         "clear dates; Figure 2). I divided the block into 12,753 field-sized patches (median 0.65 ha). A patch counts "
-        "as rice if it was densely green in late September (NDVI, a greenness index, of at least 0.65) and bare by 30 "
+        "as rice if it was densely green over 10 September to 5 October (median NDVI, a greenness index, of at least 0.65) and bare by 30 "
         "November. It counts as burned if, between its harvest and 25 November, it was bare (NDVI below 0.30), dark (band "
         "11 below 0.15) and flat (NBR2 below 0.05, meaning band 12 is nearly as bright as band 11).",
         "Burns are counted from 15 October to 25 November, the weeks that hold the harvest and every fire detection but "
@@ -77,7 +78,7 @@ SECTIONS = [
         "almost any fire point has a burned field nearby: 57 of the 60 do, but so do 93 % of random points in "
         "rice land. From the map's side, 254 of the 1,223 burned fields (21 %) have a fire "
         "point within 375 m, the same rate as harvested fields (20 %). Only 5 of the 60 points fall on a patch "
-        "I called burned (54 on harvested, 1 on non-rice), close to the 7 expected by chance.",
+        "I called burned (54 on harvested, 1 on non-rice), close to the 6 or 7 expected by chance.",
         "Timing is where the two sources agree. Of 339 pairs of a fire point and a nearby burned field, 71 % show "
         "the field turning black 0 to 6 days after the fire, against 51 % (95 % range 42 to 60 %) when the fire dates are "
         "shuffled. VIIRS also misses fires between passes, under smoke or too small to register, and flags other hot "
@@ -105,10 +106,10 @@ SECTIONS = [
     ("Sources and code", [
         "Walker (2024, Remote Sensing 16:342) tested eight indices, including NBR, against 62 burned and 212 "
         "tilled-unburned plots ground-checked in Punjab in 2019: burned and tilled fields looked alike after two or three "
-        "days, and with every image checked by hand Sentinel-2 still missed 72 % of known burns. Liu et al. (2019, "
+        "days, and with every image mapped by hand Sentinel-2 still missed 72 % of known burns. Liu et al. (2019, "
         "Environ. Res. Commun. 1:011007) used a hybrid MODIS-Landsat NBR method for Punjab and Haryana, tested against a "
         "2016 village survey (r = 0.67; burned share 26 % low), and note that NBR mixes up harvest and burning.",
-        "Code: https://github.com/landon2199/punjab-burn-or-harvest",
+        "Code: https://github.com/landon2199/punjab-burn-or-harvest. Time spent: about 5 hours of my own work, with AI tools for code and drafting.",
     ]),
 ]
 
