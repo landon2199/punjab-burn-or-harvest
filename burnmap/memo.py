@@ -57,7 +57,7 @@ SECTIONS = [
         "in Sentinel-2's two SWIR bands. Tilled soil also reflects equally in both bands "
         "but is much brighter, and wet soil is darker in the longer band. The rule therefore looks for a field that is "
         "dark and flat in SWIR after its own harvest.",
-        "I looked at the whole season, not only the burning weeks: every Sentinel-2 image from 1 September, while the "
+        "I used every Sentinel-2 image from 1 September, while the "
         "rice was still green, to 10 December, a month after the last fire detection (Microsoft Planetary Computer; 33 "
         "clear dates; Figure 2). I divided the block into 12,753 field-sized patches (median 0.65 ha). A patch counts "
         "as rice if it was densely green over 10 September to 5 October (median NDVI, a greenness index, of at least 0.65) and bare by 30 "
@@ -66,8 +66,8 @@ SECTIONS = [
         "Burns are counted from 15 October to 25 November, the weeks that hold the harvest and every fire detection but "
         "one (fires peaked from 31 October to 4 November). Looking outside that window finds little. Searching every date "
         "after each field's harvest adds no burns before 15 October and 32 fields (0.3 % of rice patches) that first turn "
-        "dark between 27 November and 9 December, after the last fire detection. Those could be late burns or wet soil, "
-        "so I report them here rather than add them to the count. Shifting the window two weeks either way moves the "
+        "dark between 27 November and 9 December, after the last fire detection. These could be late burns or wet soil, "
+        "so I leave them out of the count. Shifting the window two weeks either way moves the "
         "burned share of rice patches only from 11 % to between 10.4 and 11.2 %, so the dates do not drive the result. "
         "The darkness threshold matters more: 0.13 or 0.17 instead of 0.15 gives 5 or 17 %, which is why I checked the "
         "map by eye.",
@@ -81,8 +81,7 @@ SECTIONS = [
         "I called burned (54 on harvested, 1 on non-rice), close to the 6 or 7 expected by chance.",
         "Timing is where the two sources agree. Of 339 pairs of a fire point and a nearby burned field, 71 % show "
         "the field turning black 0 to 6 days after the fire, against 51 % (95 % range 42 to 60 %) when the fire dates are "
-        "shuffled. VIIRS also misses fires between passes, under smoke or too small to register, and flags other hot "
-        "spots too.",
+        "shuffled. VIIRS also misses fires between passes or under smoke, and flags other hot spots."
     ]),
     ("What did not work", [
         "The standard burn index. I began with the Normalized Burn Ratio (NBR) and its before-and-after change (dNBR). "
@@ -109,9 +108,25 @@ SECTIONS = [
         "days, and with every image mapped by hand Sentinel-2 still missed 72 % of known burns. Liu et al. (2019, "
         "Environ. Res. Commun. 1:011007) used a hybrid MODIS-Landsat NBR method for Punjab and Haryana, tested against a "
         "2016 village survey (r = 0.67; burned share 26 % low), and note that NBR mixes up harvest and burning.",
-        "Code: https://github.com/landon2199/punjab-burn-or-harvest. Time spent: about 5 hours of my own work, with AI tools for code and drafting.",
+        "Code: github.com/landon2199/punjab-burn-or-harvest. Time spent: about 5 hours, plus AI tools for code and drafting.",
     ]),
 ]
+REPO = "https://github.com/landon2199/punjab-burn-or-harvest"
+
+
+def add_link(par, url, text):
+    """Append a clickable hyperlink (blue, underlined) to a python-docx paragraph."""
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.opc.constants import RELATIONSHIP_TYPE as RT
+    rid = par.part.relate_to(url, RT.HYPERLINK, is_external=True)
+    h = OxmlElement("w:hyperlink"); h.set(qn("r:id"), rid)
+    r = OxmlElement("w:r"); pr = OxmlElement("w:rPr")
+    c = OxmlElement("w:color"); c.set(qn("w:val"), "0563C1"); pr.append(c)
+    u = OxmlElement("w:u"); u.set(qn("w:val"), "single"); pr.append(u)
+    r.append(pr); tx = OxmlElement("w:t"); tx.text = text; r.append(tx); h.append(r)
+    par._p.append(h)
+
 
 def build():
     doc = Document()
@@ -120,7 +135,7 @@ def build():
     for side in ("left_margin", "right_margin", "top_margin", "bottom_margin"):
         setattr(sec, side, Inches(0.75))
     st = doc.styles["Normal"]; st.font.name = "Calibri"; st.font.size = Pt(10.5)
-    st.paragraph_format.space_after = Pt(3.5); st.paragraph_format.space_before = Pt(0)
+    st.paragraph_format.space_after = Pt(2.5); st.paragraph_format.space_before = Pt(0)
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     r = p.add_run(TITLE); r.bold = True; r.font.size = Pt(14)
     for s in SUB:
@@ -145,6 +160,9 @@ def build():
                         run.font.size = Pt(10); run.bold = ri == 0
                         cell.paragraphs[0].paragraph_format.space_after = Pt(0)
                 gap = True
+            elif t.startswith("Code: "):   # real hyperlink, so the link is clickable in the DOCX and the PDF
+                shown = REPO.split("//")[1]
+                q = doc.add_paragraph("Code: "); add_link(q, REPO, shown); q.add_run(t[len("Code: " + shown):])
             else:
                 q = doc.add_paragraph(t.replace(" %", " %"))   # keep % with its number
                 if gap: q.paragraph_format.space_before = Pt(6); gap = False
