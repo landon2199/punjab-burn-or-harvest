@@ -108,7 +108,7 @@ SECTIONS = [
         "days, and with every image checked by hand Sentinel-2 still missed 72 % of known burns. Liu et al. (2019, "
         "Environ. Res. Commun. 1:011007) used a hybrid MODIS-Landsat NBR method for Punjab and Haryana, tested against a "
         "2016 village survey (r = 0.67; burned share 26 % low), and note that NBR mixes up harvest and burning.",
-        "Code: [link to add]",
+        "Code: https://github.com/landon2199/punjab-burn-or-harvest",
     ]),
 ]
 
