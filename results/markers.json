@@ -1,0 +1,266 @@
+{
+ "best_bin_per_index": [
+  {
+   "index": "BAI 1/((0.1-red)^2+(0.06-NIR)^2)",
+   "in_rule": false,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.748,
+   "separation": 0.496
+  },
+  {
+   "index": "NBR (B08-B12)/(B08+B12)",
+   "in_rule": false,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.275,
+   "separation": 0.45
+  },
+  {
+   "index": "NIR/SWIR1",
+   "in_rule": false,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.276,
+   "separation": 0.448
+  },
+  {
+   "index": "SWIR1 (B11)",
+   "in_rule": true,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.306,
+   "separation": 0.389
+  },
+  {
+   "index": "NBR2 (B11-B12)/(B11+B12)",
+   "in_rule": true,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.318,
+   "separation": 0.365
+  },
+  {
+   "index": "visible mean (B02-B04)",
+   "in_rule": false,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.348,
+   "separation": 0.305
+  },
+  {
+   "index": "NDVI",
+   "in_rule": true,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.359,
+   "separation": 0.283
+  },
+  {
+   "index": "SWIR2 (B12)",
+   "in_rule": false,
+   "bin_start": 15,
+   "bin_end": 20,
+   "auc": 0.398,
+   "separation": 0.205
+  }
+ ],
+ "char_duration": {
+  "n_burned_fields": 1223,
+  "fields_with_one_char_look_pct": 90.5,
+  "lower_days_median": 0.0,
+  "upper_days_median": 2.0,
+  "upper_days_q25_q75": [
+   2.0,
+   3.0
+  ],
+  "gap_before_first_char_days_median": 2.0
+ },
+ "lasting_marker": {
+  "days_after_harvest": [
+   15,
+   40
+  ],
+  "n_fields": {
+   "other harvested": 9679,
+   "S2 burned": 1223,
+   "harvested, Landsat char": 305
+  },
+  "median_by_group": {
+   "S2 burned": {
+    "BAI": 104.963,
+    "NBR": -0.175,
+    "B08": 0.156,
+    "B11": 0.225,
+    "B12": 0.224
+   },
+   "harvested, Landsat char": {
+    "BAI": 111.797,
+    "NBR": -0.186,
+    "B08": 0.153,
+    "B11": 0.221,
+    "B12": 0.222
+   },
+   "other harvested": {
+    "BAI": 67.198,
+    "NBR": -0.113,
+    "B08": 0.179,
+    "B11": 0.237,
+    "B12": 0.225
+   }
+  },
+  "auc_vs_other_harvested": {
+   "BAI": {
+    "S2 burned": 0.765,
+    "harvested, Landsat char": 0.837
+   },
+   "NBR": {
+    "S2 burned": 0.274,
+    "harvested, Landsat char": 0.23
+   },
+   "B08": {
+    "S2 burned": 0.233,
+    "harvested, Landsat char": 0.161
+   }
+  },
+  "bai_line": 84.6,
+  "youden_j": 0.395,
+  "s2_burned_above_line_pct": 68.0,
+  "other_harvested_above_line_pct": 28.6,
+  "landsat_only_burns_above_line_pct": 81.3,
+  "rice_area_above_line_pct": 34.9,
+  "rice_area_with_a_15_40_day_look_pct": 100.0
+ },
+ "mixture": {
+  "k_by_bic": 6,
+  "bic": {
+   "2": 48327,
+   "3": 46238,
+   "4": 37947,
+   "5": 33559,
+   "6": 32674
+  },
+  "components_dark_to_bright": [
+   {
+    "comp": 2,
+    "n_fields": 2168,
+    "area_ha": 1758.1,
+    "median_spectrum": {
+     "B02": 0.057,
+     "B03": 0.064,
+     "B04": 0.073,
+     "B08": 0.095,
+     "B11": 0.153,
+     "B12": 0.152
+    },
+    "B12_over_B11": 1.0,
+    "share_rule_burned": 0.431,
+    "rule_class_counts": {
+     "harvested, not burned": 1233,
+     "burned": 935
+    },
+    "median_date": "2025-11-06"
+   },
+   {
+    "comp": 3,
+    "n_fields": 1105,
+    "area_ha": 876.1,
+    "median_spectrum": {
+     "B02": 0.124,
+     "B03": 0.131,
+     "B04": 0.132,
+     "B08": 0.143,
+     "B11": 0.173,
+     "B12": 0.156
+    },
+    "B12_over_B11": 0.9,
+    "share_rule_burned": 0.221,
+    "rule_class_counts": {
+     "harvested, not burned": 861,
+     "burned": 244
+    },
+    "median_date": "2025-11-04"
+   },
+   {
+    "comp": 4,
+    "n_fields": 1857,
+    "area_ha": 1365.6,
+    "median_spectrum": {
+     "B02": 0.057,
+     "B03": 0.075,
+     "B04": 0.09,
+     "B08": 0.14,
+     "B11": 0.185,
+     "B12": 0.158
+    },
+    "B12_over_B11": 0.85,
+    "share_rule_burned": 0.022,
+    "rule_class_counts": {
+     "harvested, not burned": 1817,
+     "burned": 40
+    },
+    "median_date": "2025-11-09"
+   },
+   {
+    "comp": 5,
+    "n_fields": 456,
+    "area_ha": 327.6,
+    "median_spectrum": {
+     "B02": 0.131,
+     "B03": 0.144,
+     "B04": 0.148,
+     "B08": 0.21,
+     "B11": 0.223,
+     "B12": 0.186
+    },
+    "B12_over_B11": 0.83,
+    "share_rule_burned": 0.009,
+    "rule_class_counts": {
+     "harvested, not burned": 452,
+     "burned": 4
+    },
+    "median_date": "2025-11-04"
+   },
+   {
+    "comp": 1,
+    "n_fields": 3378,
+    "area_ha": 2794.4,
+    "median_spectrum": {
+     "B02": 0.079,
+     "B03": 0.095,
+     "B04": 0.112,
+     "B08": 0.146,
+     "B11": 0.225,
+     "B12": 0.231
+    },
+    "B12_over_B11": 1.03,
+    "share_rule_burned": 0.0,
+    "rule_class_counts": {
+     "harvested, not burned": 3377,
+     "not rice / unclear": 1
+    },
+    "median_date": "2025-11-07"
+   },
+   {
+    "comp": 0,
+    "n_fields": 2240,
+    "area_ha": 1727.4,
+    "median_spectrum": {
+     "B02": 0.076,
+     "B03": 0.1,
+     "B04": 0.119,
+     "B08": 0.183,
+     "B11": 0.234,
+     "B12": 0.215
+    },
+    "B12_over_B11": 0.92,
+    "share_rule_burned": 0.0,
+    "rule_class_counts": {
+     "harvested, not burned": 2240
+    },
+    "median_date": "2025-11-12"
+   }
+  ]
+ },
+ "mixture_darkest_component_share_of_rice_area_pct": 19.9
+}

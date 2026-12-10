@@ -1,0 +1,1041 @@
+{
+ "classes": {
+  "burned": {
+   "fields": 1223,
+   "area_ha": 1028.25,
+   "area_pct": 10.28
+  },
+  "harvested, not burned": {
+   "fields": 9984,
+   "area_ha": 7822.31,
+   "area_pct": 78.22
+  },
+  "not rice / unclear": {
+   "fields": 1546,
+   "area_ha": 1149.44,
+   "area_pct": 11.49
+  }
+ },
+ "usable_s2_dates": [
+  "2025-09-13",
+  "2025-09-15",
+  "2025-09-23",
+  "2025-09-25",
+  "2025-09-27",
+  "2025-09-30",
+  "2025-10-05",
+  "2025-10-10",
+  "2025-10-13",
+  "2025-10-15",
+  "2025-10-17",
+  "2025-10-18",
+  "2025-10-20",
+  "2025-10-23",
+  "2025-10-25",
+  "2025-11-02",
+  "2025-11-04",
+  "2025-11-06",
+  "2025-11-07",
+  "2025-11-09",
+  "2025-11-12",
+  "2025-11-14",
+  "2025-11-17",
+  "2025-11-19",
+  "2025-11-22",
+  "2025-11-24",
+  "2025-11-26",
+  "2025-11-27",
+  "2025-11-29",
+  "2025-12-02",
+  "2025-12-04",
+  "2025-12-07",
+  "2025-12-09"
+ ],
+ "segments": {
+  "n": 12753,
+  "median_ha": 0.65,
+  "p10_ha": 0.33,
+  "p90_ha": 1.4
+ },
+ "burn_first_seen": {
+  "10-23": 5,
+  "11-02": 487,
+  "11-04": 244,
+  "11-06": 20,
+  "11-07": 187,
+  "11-09": 223,
+  "11-12": 44,
+  "11-14": 6,
+  "11-22": 6,
+  "11-24": 1
+ },
+ "harvest_date": {
+  "10-05": 19,
+  "10-10": 39,
+  "10-13": 58,
+  "10-15": 126,
+  "10-17": 324,
+  "10-18": 168,
+  "10-20": 797,
+  "10-23": 2370,
+  "10-25": 2165,
+  "11-02": 4575,
+  "11-04": 532,
+  "11-06": 9,
+  "11-07": 3,
+  "11-09": 8,
+  "11-12": 5,
+  "11-14": 8,
+  "11-17": 1,
+  "11-22": 1,
+  "11-24": 1
+ },
+ "threshold_sensitivity": {
+  "dark<0.13 flat<0.03": 0.0492,
+  "dark<0.13 flat<0.05": 0.0516,
+  "dark<0.13 flat<0.08": 0.0554,
+  "dark<0.14 flat<0.03": 0.0719,
+  "dark<0.14 flat<0.05": 0.0774,
+  "dark<0.14 flat<0.08": 0.0852,
+  "dark<0.15 flat<0.03": 0.0984,
+  "dark<0.15 flat<0.05": 0.1091,
+  "dark<0.15 flat<0.08": 0.1207,
+  "dark<0.16 flat<0.03": 0.1232,
+  "dark<0.16 flat<0.05": 0.1411,
+  "dark<0.16 flat<0.08": 0.1584,
+  "dark<0.17 flat<0.03": 0.1473,
+  "dark<0.17 flat<0.05": 0.1727,
+  "dark<0.17 flat<0.08": 0.1985
+ },
+ "window_sensitivity": [
+  {
+   "window": "base 15 Oct - 25 Nov",
+   "burned": 1223,
+   "harvested, not burned": 9984,
+   "not rice / unclear": 1546,
+   "burned share of rice-like": 0.109
+  },
+  {
+   "window": "2 weeks earlier 1 Oct - 11 Nov",
+   "burned": 1166,
+   "harvested, not burned": 10007,
+   "not rice / unclear": 1580,
+   "burned share of rice-like": 0.104
+  },
+  {
+   "window": "2 weeks later 29 Oct - 9 Dec",
+   "burned": 1250,
+   "harvested, not burned": 9959,
+   "not rice / unclear": 1544,
+   "burned share of rice-like": 0.112
+  },
+  {
+   "window": "start 2 weeks later 29 Oct - 25 Nov",
+   "burned": 1218,
+   "harvested, not burned": 9989,
+   "not rice / unclear": 1546,
+   "burned share of rice-like": 0.109
+  },
+  {
+   "window": "end 2 weeks earlier 15 Oct - 11 Nov",
+   "burned": 1166,
+   "harvested, not burned": 10007,
+   "not rice / unclear": 1580,
+   "burned share of rice-like": 0.104
+  }
+ ],
+ "firms_proximity": {
+  "n_fire_points": 60,
+  "n_burned_fields": 1223,
+  "fire_dates": {
+   "10-13": 1,
+   "10-25": 2,
+   "10-26": 1,
+   "10-27": 1,
+   "10-29": 5,
+   "10-30": 1,
+   "10-31": 11,
+   "11-01": 6,
+   "11-02": 5,
+   "11-03": 10,
+   "11-04": 7,
+   "11-06": 1,
+   "11-07": 3,
+   "11-08": 2,
+   "11-09": 2,
+   "11-11": 2
+  },
+  "fire_points_by_class_under": {
+   "harvested, not burned": 54,
+   "burned": 5,
+   "not rice / unclear": 1
+  },
+  "200": {
+   "burned_fields_with_fire_any_date": "79 / 1223 (6.5%)",
+   "burned_fields_with_fire_0to6d_before": "56 / 1223 (4.6%)",
+   "baseline_harvested_fields_with_fire": "6.9%",
+   "fire_points_with_no_burned_field": "25 / 60 (41.7%)",
+   "baseline_random_rice_points_with_no_burned_field": "35.5%"
+  },
+  "375": {
+   "burned_fields_with_fire_any_date": "254 / 1223 (20.8%)",
+   "burned_fields_with_fire_0to6d_before": "194 / 1223 (15.9%)",
+   "baseline_harvested_fields_with_fire": "19.6%",
+   "fire_points_with_no_burned_field": "3 / 60 (5.0%)",
+   "baseline_random_rice_points_with_no_burned_field": "6.6%"
+  },
+  "750": {
+   "burned_fields_with_fire_any_date": "610 / 1223 (49.9%)",
+   "burned_fields_with_fire_0to6d_before": "409 / 1223 (33.4%)",
+   "baseline_harvested_fields_with_fire": "51.2%",
+   "fire_points_with_no_burned_field": "0 / 60 (0.0%)",
+   "baseline_random_rice_points_with_no_burned_field": "0.0%"
+  }
+ },
+ "firms_density": {
+  "375": {
+   "burned_share_around_fires": 0.113,
+   "around_random_rice": 0.117,
+   "difference_95ci": [
+    -0.024,
+    0.017
+   ]
+  },
+  "750": {
+   "burned_share_around_fires": 0.107,
+   "around_random_rice": 0.116,
+   "difference_95ci": [
+    -0.022,
+    0.005
+   ]
+  },
+  "1500": {
+   "burned_share_around_fires": 0.114,
+   "around_random_rice": 0.116,
+   "difference_95ci": [
+    -0.01,
+    0.008
+   ]
+  }
+ },
+ "firms_timing_375": {
+  "pairs": 339,
+  "observed_share": 0.714,
+  "null_mean": 0.513,
+  "null_95": [
+   0.416,
+   0.602
+  ],
+  "p_one_sided": 0.0
+ },
+ "firms_timing_200": {
+  "pairs": 86,
+  "observed_share": 0.709,
+  "null_mean": 0.501,
+  "null_95": [
+   0.36,
+   0.64
+  ],
+  "p_one_sided": 0.0018
+ },
+ "landsat": {
+  "same_day_4nov": {
+   "false": {
+    "false": 10364,
+    "true": 151
+   },
+   "true": {
+    "false": 76,
+    "true": 196
+   }
+  },
+  "2025-10-27": {
+   "sum": {
+    "burned": 0,
+    "harvested, not burned": 13
+   },
+   "size": {
+    "burned": 683,
+    "harvested, not burned": 5383
+   }
+  },
+  "2025-11-05": {
+   "sum": {
+    "burned": 138,
+    "harvested, not burned": 157
+   },
+   "size": {
+    "burned": 1223,
+    "harvested, not burned": 9950
+   }
+  },
+  "2025-11-13": {
+   "sum": {
+    "burned": 12,
+    "harvested, not burned": 4
+   },
+   "size": {
+    "burned": 1223,
+    "harvested, not burned": 9975
+   }
+  },
+  "any_date": {
+   "false": {
+    "burned": 914,
+    "harvested, not burned": 9679,
+    "not rice / unclear": 2
+   },
+   "true": {
+    "burned": 309,
+    "harvested, not burned": 305,
+    "not rice / unclear": 0
+   }
+  }
+ },
+ "radar": {
+  "n_burned_cohort": 487,
+  "n_harvested_cohort": 9433,
+  "table": [
+   {
+    "date": "09-15",
+    "orbit": "asce",
+    "vh_db_burned": -16.0,
+    "vh_db_harv": -15.8,
+    "auc_vh": 0.562,
+    "vv_db_burned": -10.93,
+    "vv_db_harv": -10.49,
+    "auc_vv": 0.585,
+    "auc_vh-vv": 0.568
+   },
+   {
+    "date": "09-16",
+    "orbit": "desc",
+    "vh_db_burned": -14.97,
+    "vh_db_harv": -14.89,
+    "auc_vh": 0.522,
+    "vv_db_burned": -10.51,
+    "vv_db_harv": -10.22,
+    "auc_vv": 0.569,
+    "auc_vh-vv": 0.574
+   },
+   {
+    "date": "09-20",
+    "orbit": "asce",
+    "vh_db_burned": -15.87,
+    "vh_db_harv": -15.86,
+    "auc_vh": 0.503,
+    "vv_db_burned": -11.27,
+    "vv_db_harv": -11.19,
+    "auc_vv": 0.521,
+    "auc_vh-vv": 0.53
+   },
+   {
+    "date": "09-23",
+    "orbit": "desc",
+    "vh_db_burned": -14.51,
+    "vh_db_harv": -14.67,
+    "auc_vh": 0.548,
+    "vv_db_burned": -9.4,
+    "vv_db_harv": -9.44,
+    "auc_vv": 0.502,
+    "auc_vh-vv": 0.544
+   },
+   {
+    "date": "09-27",
+    "orbit": "asce",
+    "vh_db_burned": -15.59,
+    "vh_db_harv": -15.37,
+    "auc_vh": 0.582,
+    "vv_db_burned": -10.27,
+    "vv_db_harv": -9.93,
+    "auc_vv": 0.572,
+    "auc_vh-vv": 0.515
+   },
+   {
+    "date": "09-28",
+    "orbit": "desc",
+    "vh_db_burned": -14.55,
+    "vh_db_harv": -14.25,
+    "auc_vh": 0.601,
+    "vv_db_burned": -9.64,
+    "vv_db_harv": -9.34,
+    "auc_vv": 0.596,
+    "auc_vh-vv": 0.506
+   },
+   {
+    "date": "10-02",
+    "orbit": "asce",
+    "vh_db_burned": -16.13,
+    "vh_db_harv": -15.83,
+    "auc_vh": 0.603,
+    "vv_db_burned": -11.37,
+    "vv_db_harv": -10.96,
+    "auc_vv": 0.593,
+    "auc_vh-vv": 0.509
+   },
+   {
+    "date": "10-05",
+    "orbit": "desc",
+    "vh_db_burned": -16.86,
+    "vh_db_harv": -16.43,
+    "auc_vh": 0.64,
+    "vv_db_burned": -10.87,
+    "vv_db_harv": -10.56,
+    "auc_vv": 0.596,
+    "auc_vh-vv": 0.531
+   },
+   {
+    "date": "10-09",
+    "orbit": "asce",
+    "vh_db_burned": -15.74,
+    "vh_db_harv": -15.57,
+    "auc_vh": 0.56,
+    "vv_db_burned": -9.61,
+    "vv_db_harv": -9.6,
+    "auc_vv": 0.508,
+    "auc_vh-vv": 0.54
+   },
+   {
+    "date": "10-10",
+    "orbit": "desc",
+    "vh_db_burned": -15.38,
+    "vh_db_harv": -15.07,
+    "auc_vh": 0.609,
+    "vv_db_burned": -10.29,
+    "vv_db_harv": -10.0,
+    "auc_vv": 0.585,
+    "auc_vh-vv": 0.512
+   },
+   {
+    "date": "10-14",
+    "orbit": "asce",
+    "vh_db_burned": -16.25,
+    "vh_db_harv": -15.95,
+    "auc_vh": 0.597,
+    "vv_db_burned": -11.16,
+    "vv_db_harv": -10.78,
+    "auc_vv": 0.566,
+    "auc_vh-vv": 0.516
+   },
+   {
+    "date": "10-17",
+    "orbit": "desc",
+    "vh_db_burned": -17.34,
+    "vh_db_harv": -16.92,
+    "auc_vh": 0.628,
+    "vv_db_burned": -11.6,
+    "vv_db_harv": -11.11,
+    "auc_vv": 0.636,
+    "auc_vh-vv": 0.537
+   },
+   {
+    "date": "10-21",
+    "orbit": "asce",
+    "vh_db_burned": -14.48,
+    "vh_db_harv": -14.82,
+    "auc_vh": 0.575,
+    "vv_db_burned": -8.7,
+    "vv_db_harv": -8.97,
+    "auc_vv": 0.54,
+    "auc_vh-vv": 0.528
+   },
+   {
+    "date": "10-22",
+    "orbit": "desc",
+    "vh_db_burned": -15.0,
+    "vh_db_harv": -15.12,
+    "auc_vh": 0.534,
+    "vv_db_burned": -9.89,
+    "vv_db_harv": -10.0,
+    "auc_vv": 0.515,
+    "auc_vh-vv": 0.516
+   },
+   {
+    "date": "10-26",
+    "orbit": "asce",
+    "vh_db_burned": -14.73,
+    "vh_db_harv": -15.07,
+    "auc_vh": 0.585,
+    "vv_db_burned": -10.52,
+    "vv_db_harv": -10.04,
+    "auc_vv": 0.552,
+    "auc_vh-vv": 0.632
+   },
+   {
+    "date": "10-29",
+    "orbit": "desc",
+    "vh_db_burned": -16.89,
+    "vh_db_harv": -16.61,
+    "auc_vh": 0.55,
+    "vv_db_burned": -11.84,
+    "vv_db_harv": -10.76,
+    "auc_vv": 0.683,
+    "auc_vh-vv": 0.667
+   },
+   {
+    "date": "11-02",
+    "orbit": "asce",
+    "vh_db_burned": -17.79,
+    "vh_db_harv": -16.34,
+    "auc_vh": 0.705,
+    "vv_db_burned": -10.18,
+    "vv_db_harv": -9.68,
+    "auc_vv": 0.577,
+    "auc_vh-vv": 0.699
+   },
+   {
+    "date": "11-03",
+    "orbit": "desc",
+    "vh_db_burned": -16.77,
+    "vh_db_harv": -16.19,
+    "auc_vh": 0.608,
+    "vv_db_burned": -10.73,
+    "vv_db_harv": -10.43,
+    "auc_vv": 0.562,
+    "auc_vh-vv": 0.545
+   },
+   {
+    "date": "11-07",
+    "orbit": "asce",
+    "vh_db_burned": -18.45,
+    "vh_db_harv": -17.74,
+    "auc_vh": 0.651,
+    "vv_db_burned": -11.77,
+    "vv_db_harv": -11.38,
+    "auc_vv": 0.58,
+    "auc_vh-vv": 0.588
+   },
+   {
+    "date": "11-10",
+    "orbit": "desc",
+    "vh_db_burned": -21.47,
+    "vh_db_harv": -20.57,
+    "auc_vh": 0.632,
+    "vv_db_burned": -12.05,
+    "vv_db_harv": -11.92,
+    "auc_vv": 0.54,
+    "auc_vh-vv": 0.631
+   },
+   {
+    "date": "11-14",
+    "orbit": "asce",
+    "vh_db_burned": -19.23,
+    "vh_db_harv": -18.84,
+    "auc_vh": 0.599,
+    "vv_db_burned": -11.05,
+    "vv_db_harv": -11.05,
+    "auc_vv": 0.5,
+    "auc_vh-vv": 0.618
+   },
+   {
+    "date": "11-15",
+    "orbit": "desc",
+    "vh_db_burned": -19.31,
+    "vh_db_harv": -18.99,
+    "auc_vh": 0.584,
+    "vv_db_burned": -11.17,
+    "vv_db_harv": -11.02,
+    "auc_vv": 0.521,
+    "auc_vh-vv": 0.566
+   },
+   {
+    "date": "11-19",
+    "orbit": "asce",
+    "vh_db_burned": -18.81,
+    "vh_db_harv": -18.44,
+    "auc_vh": 0.606,
+    "vv_db_burned": -11.96,
+    "vv_db_harv": -11.79,
+    "auc_vv": 0.549,
+    "auc_vh-vv": 0.549
+   },
+   {
+    "date": "11-22",
+    "orbit": "desc",
+    "vh_db_burned": -21.25,
+    "vh_db_harv": -20.66,
+    "auc_vh": 0.602,
+    "vv_db_burned": -12.07,
+    "vv_db_harv": -11.8,
+    "auc_vv": 0.561,
+    "auc_vh-vv": 0.58
+   },
+   {
+    "date": "11-26",
+    "orbit": "asce",
+    "vh_db_burned": -18.62,
+    "vh_db_harv": -18.18,
+    "auc_vh": 0.574,
+    "vv_db_burned": -10.49,
+    "vv_db_harv": -10.35,
+    "auc_vv": 0.528,
+    "auc_vh-vv": 0.566
+   },
+   {
+    "date": "11-27",
+    "orbit": "desc",
+    "vh_db_burned": -17.86,
+    "vh_db_harv": -17.63,
+    "auc_vh": 0.542,
+    "vv_db_burned": -10.06,
+    "vv_db_harv": -9.86,
+    "auc_vv": 0.514,
+    "auc_vh-vv": 0.544
+   },
+   {
+    "date": "12-01",
+    "orbit": "asce",
+    "vh_db_burned": -16.59,
+    "vh_db_harv": -16.86,
+    "auc_vh": 0.54,
+    "vv_db_burned": -9.54,
+    "vv_db_harv": -10.12,
+    "auc_vv": 0.566,
+    "auc_vh-vv": 0.54
+   },
+   {
+    "date": "12-04",
+    "orbit": "desc",
+    "vh_db_burned": -16.51,
+    "vh_db_harv": -16.96,
+    "auc_vh": 0.564,
+    "vv_db_burned": -8.7,
+    "vv_db_harv": -9.36,
+    "auc_vv": 0.589,
+    "auc_vh-vv": 0.516
+   },
+   {
+    "date": "12-08",
+    "orbit": "asce",
+    "vh_db_burned": -15.73,
+    "vh_db_harv": -15.99,
+    "auc_vh": 0.556,
+    "vv_db_burned": -7.49,
+    "vv_db_harv": -7.94,
+    "auc_vv": 0.575,
+    "auc_vh-vv": 0.529
+   },
+   {
+    "date": "12-09",
+    "orbit": "desc",
+    "vh_db_burned": -15.31,
+    "vh_db_harv": -15.55,
+    "auc_vh": 0.565,
+    "vv_db_burned": -7.03,
+    "vv_db_harv": -7.42,
+    "auc_vv": 0.562,
+    "auc_vh-vv": 0.502
+   }
+  ]
+ },
+ "spectra": {
+  "char (B11 < 0.14, 2-12 Nov)": {
+   "n_obs": 1172,
+   "B02": 0.058,
+   "B03": 0.061,
+   "B04": 0.066,
+   "B08": 0.083,
+   "B11": 0.124,
+   "B12": 0.123,
+   "B12/B11": 0.99
+  },
+  "dark early, wet soil? (B11 < 0.14, 15-25 Oct)": {
+   "n_obs": 184,
+   "B02": 0.043,
+   "B03": 0.075,
+   "B04": 0.078,
+   "B08": 0.12,
+   "B11": 0.117,
+   "B12": 0.069,
+   "B12/B11": 0.59
+  },
+  "tilled soil (B11 0.17-0.22, 6-19 Nov)": {
+   "n_obs": 9375,
+   "B02": 0.066,
+   "B03": 0.083,
+   "B04": 0.099,
+   "B08": 0.133,
+   "B11": 0.208,
+   "B12": 0.205,
+   "B12/B11": 0.99
+  },
+  "straw (B11 > 0.28, 2 Nov)": {
+   "n_obs": 5510,
+   "B02": 0.102,
+   "B03": 0.133,
+   "B04": 0.185,
+   "B08": 0.293,
+   "B11": 0.384,
+   "B12": 0.288,
+   "B12/B11": 0.75
+  }
+ },
+ "cohorts": {
+  "burned_2nov": {
+   "n": 487,
+   "B11_2nov": 0.129,
+   "B11_12to19nov": 0.247,
+   "NBR_13oct": 0.474,
+   "NBR_7to19nov": -0.21
+  },
+  "harvested": {
+   "n": 9433,
+   "B11_2nov": 0.286,
+   "B11_12to19nov": 0.25,
+   "NBR_13oct": 0.481,
+   "NBR_7to19nov": -0.176
+  },
+  "dNBR>=0.1 share, burned": 1.0,
+  "dNBR>=0.1 share, harvested, not burned": 0.997,
+  "darkest_B11_date_top": {
+   "10-18": 5110,
+   "11-02": 1522,
+   "11-24": 839
+  }
+ },
+ "markers": {
+  "best_bin_per_index": [
+   {
+    "index": "BAI 1/((0.1-red)^2+(0.06-NIR)^2)",
+    "in_rule": false,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.748,
+    "separation": 0.496
+   },
+   {
+    "index": "NBR (B08-B12)/(B08+B12)",
+    "in_rule": false,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.275,
+    "separation": 0.45
+   },
+   {
+    "index": "NIR/SWIR1",
+    "in_rule": false,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.276,
+    "separation": 0.448
+   },
+   {
+    "index": "SWIR1 (B11)",
+    "in_rule": true,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.306,
+    "separation": 0.389
+   },
+   {
+    "index": "NBR2 (B11-B12)/(B11+B12)",
+    "in_rule": true,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.318,
+    "separation": 0.365
+   },
+   {
+    "index": "visible mean (B02-B04)",
+    "in_rule": false,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.348,
+    "separation": 0.305
+   },
+   {
+    "index": "NDVI",
+    "in_rule": true,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.359,
+    "separation": 0.283
+   },
+   {
+    "index": "SWIR2 (B12)",
+    "in_rule": false,
+    "bin_start": 15,
+    "bin_end": 20,
+    "auc": 0.398,
+    "separation": 0.205
+   }
+  ],
+  "char_duration": {
+   "n_burned_fields": 1223,
+   "fields_with_one_char_look_pct": 90.5,
+   "lower_days_median": 0.0,
+   "upper_days_median": 2.0,
+   "upper_days_q25_q75": [
+    2.0,
+    3.0
+   ],
+   "gap_before_first_char_days_median": 2.0
+  },
+  "lasting_marker": {
+   "days_after_harvest": [
+    15,
+    40
+   ],
+   "n_fields": {
+    "other harvested": 9679,
+    "S2 burned": 1223,
+    "harvested, Landsat char": 305
+   },
+   "median_by_group": {
+    "S2 burned": {
+     "BAI": 104.963,
+     "NBR": -0.175,
+     "B08": 0.156,
+     "B11": 0.225,
+     "B12": 0.224
+    },
+    "harvested, Landsat char": {
+     "BAI": 111.797,
+     "NBR": -0.186,
+     "B08": 0.153,
+     "B11": 0.221,
+     "B12": 0.222
+    },
+    "other harvested": {
+     "BAI": 67.198,
+     "NBR": -0.113,
+     "B08": 0.179,
+     "B11": 0.237,
+     "B12": 0.225
+    }
+   },
+   "auc_vs_other_harvested": {
+    "BAI": {
+     "S2 burned": 0.765,
+     "harvested, Landsat char": 0.837
+    },
+    "NBR": {
+     "S2 burned": 0.274,
+     "harvested, Landsat char": 0.23
+    },
+    "B08": {
+     "S2 burned": 0.233,
+     "harvested, Landsat char": 0.161
+    }
+   },
+   "bai_line": 84.6,
+   "youden_j": 0.395,
+   "s2_burned_above_line_pct": 68.0,
+   "other_harvested_above_line_pct": 28.6,
+   "landsat_only_burns_above_line_pct": 81.3,
+   "rice_area_above_line_pct": 34.9,
+   "rice_area_with_a_15_40_day_look_pct": 100.0
+  },
+  "mixture": {
+   "k_by_bic": 6,
+   "bic": {
+    "2": 48327,
+    "3": 46238,
+    "4": 37947,
+    "5": 33559,
+    "6": 32674
+   },
+   "components_dark_to_bright": [
+    {
+     "comp": 2,
+     "n_fields": 2168,
+     "area_ha": 1758.1,
+     "median_spectrum": {
+      "B02": 0.057,
+      "B03": 0.064,
+      "B04": 0.073,
+      "B08": 0.095,
+      "B11": 0.153,
+      "B12": 0.152
+     },
+     "B12_over_B11": 1.0,
+     "share_rule_burned": 0.431,
+     "rule_class_counts": {
+      "harvested, not burned": 1233,
+      "burned": 935
+     },
+     "median_date": "2025-11-06"
+    },
+    {
+     "comp": 3,
+     "n_fields": 1105,
+     "area_ha": 876.1,
+     "median_spectrum": {
+      "B02": 0.124,
+      "B03": 0.131,
+      "B04": 0.132,
+      "B08": 0.143,
+      "B11": 0.173,
+      "B12": 0.156
+     },
+     "B12_over_B11": 0.9,
+     "share_rule_burned": 0.221,
+     "rule_class_counts": {
+      "harvested, not burned": 861,
+      "burned": 244
+     },
+     "median_date": "2025-11-04"
+    },
+    {
+     "comp": 4,
+     "n_fields": 1857,
+     "area_ha": 1365.6,
+     "median_spectrum": {
+      "B02": 0.057,
+      "B03": 0.075,
+      "B04": 0.09,
+      "B08": 0.14,
+      "B11": 0.185,
+      "B12": 0.158
+     },
+     "B12_over_B11": 0.85,
+     "share_rule_burned": 0.022,
+     "rule_class_counts": {
+      "harvested, not burned": 1817,
+      "burned": 40
+     },
+     "median_date": "2025-11-09"
+    },
+    {
+     "comp": 5,
+     "n_fields": 456,
+     "area_ha": 327.6,
+     "median_spectrum": {
+      "B02": 0.131,
+      "B03": 0.144,
+      "B04": 0.148,
+      "B08": 0.21,
+      "B11": 0.223,
+      "B12": 0.186
+     },
+     "B12_over_B11": 0.83,
+     "share_rule_burned": 0.009,
+     "rule_class_counts": {
+      "harvested, not burned": 452,
+      "burned": 4
+     },
+     "median_date": "2025-11-04"
+    },
+    {
+     "comp": 1,
+     "n_fields": 3378,
+     "area_ha": 2794.4,
+     "median_spectrum": {
+      "B02": 0.079,
+      "B03": 0.095,
+      "B04": 0.112,
+      "B08": 0.146,
+      "B11": 0.225,
+      "B12": 0.231
+     },
+     "B12_over_B11": 1.03,
+     "share_rule_burned": 0.0,
+     "rule_class_counts": {
+      "harvested, not burned": 3377,
+      "not rice / unclear": 1
+     },
+     "median_date": "2025-11-07"
+    },
+    {
+     "comp": 0,
+     "n_fields": 2240,
+     "area_ha": 1727.4,
+     "median_spectrum": {
+      "B02": 0.076,
+      "B03": 0.1,
+      "B04": 0.119,
+      "B08": 0.183,
+      "B11": 0.234,
+      "B12": 0.215
+     },
+     "B12_over_B11": 0.92,
+     "share_rule_burned": 0.0,
+     "rule_class_counts": {
+      "harvested, not burned": 2240
+     },
+     "median_date": "2025-11-12"
+    }
+   ]
+  },
+  "mixture_darkest_component_share_of_rice_area_pct": 19.9
+ },
+ "landcover": {
+  "esa_worldcover_2021": {
+   "items": [
+    "ESA_WorldCover_10m_2021_v200_N30E075"
+   ],
+   "block_pixel_share": {
+    "cropland": 0.921,
+    "built-up": 0.0334,
+    "tree": 0.03,
+    "grass": 0.0079,
+    "bare": 0.0045,
+    "shrub": 0.0032,
+    "water": 0.0001
+   },
+   "rice_like_area_on_cropland_pct": 99.4,
+   "cropland_segments_area_ha": 9305.7,
+   "cropland_area_that_is_rice_like_pct": 94.6,
+   "area_ha_by_class_and_landcover": {
+    "burned": {
+     "bare": 0.0,
+     "built-up": 0.0,
+     "cropland": 1028.2,
+     "grass": 0.0,
+     "shrub": 0.0,
+     "tree": 0.0
+    },
+    "harvested, not burned": {
+     "bare": 7.7,
+     "built-up": 0.4,
+     "cropland": 7772.0,
+     "grass": 6.0,
+     "shrub": 2.8,
+     "tree": 33.5
+    },
+    "not rice / unclear": {
+     "bare": 21.8,
+     "built-up": 375.6,
+     "cropland": 505.4,
+     "grass": 38.2,
+     "shrub": 22.2,
+     "tree": 186.3
+    }
+   }
+  },
+  "esri_io_lulc_2023": {
+   "items": [
+    "43R-2023"
+   ],
+   "block_pixel_share": {
+    "crops": 0.9347,
+    "built area": 0.0653,
+    "water": 0.0001
+   },
+   "rice_like_area_on_cropland_pct": 99.3,
+   "cropland_segments_area_ha": 9375.2,
+   "cropland_area_that_is_rice_like_pct": 93.7,
+   "area_ha_by_class_and_landcover": {
+    "burned": {
+     "built area": 0.4,
+     "crops": 1027.9
+    },
+    "harvested, not burned": {
+     "built area": 63.3,
+     "crops": 7759.0
+    },
+    "not rice / unclear": {
+     "built area": 561.1,
+     "crops": 588.4
+    }
+   }
+  }
+ },
+ "burn_range_area": {
+  "rice_area_ha": 8851.9,
+  "s2_char_pct": 11.6,
+  "landsat_only_char_pct": 2.8,
+  "s2_plus_landsat_pct": 14.4,
+  "straw_gone_marker_pct": 34.9
+ }
+}

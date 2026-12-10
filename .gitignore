@@ -1,0 +1,10 @@
+data/
+results/*.npz
+results/*.npy
+results/*.zarr
+results/*.parquet
+results/look_*.png
+results/qc_*.png
+results/explore_*.png
+__pycache__/
+outputs/

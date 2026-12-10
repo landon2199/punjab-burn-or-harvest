@@ -1,0 +1,72 @@
+{
+ "esa_worldcover_2021": {
+  "items": [
+   "ESA_WorldCover_10m_2021_v200_N30E075"
+  ],
+  "block_pixel_share": {
+   "cropland": 0.921,
+   "built-up": 0.0334,
+   "tree": 0.03,
+   "grass": 0.0079,
+   "bare": 0.0045,
+   "shrub": 0.0032,
+   "water": 0.0001
+  },
+  "rice_like_area_on_cropland_pct": 99.4,
+  "cropland_segments_area_ha": 9305.7,
+  "cropland_area_that_is_rice_like_pct": 94.6,
+  "area_ha_by_class_and_landcover": {
+   "burned": {
+    "bare": 0.0,
+    "built-up": 0.0,
+    "cropland": 1028.2,
+    "grass": 0.0,
+    "shrub": 0.0,
+    "tree": 0.0
+   },
+   "harvested, not burned": {
+    "bare": 7.7,
+    "built-up": 0.4,
+    "cropland": 7772.0,
+    "grass": 6.0,
+    "shrub": 2.8,
+    "tree": 33.5
+   },
+   "not rice / unclear": {
+    "bare": 21.8,
+    "built-up": 375.6,
+    "cropland": 505.4,
+    "grass": 38.2,
+    "shrub": 22.2,
+    "tree": 186.3
+   }
+  }
+ },
+ "esri_io_lulc_2023": {
+  "items": [
+   "43R-2023"
+  ],
+  "block_pixel_share": {
+   "crops": 0.9347,
+   "built area": 0.0653,
+   "water": 0.0001
+  },
+  "rice_like_area_on_cropland_pct": 99.3,
+  "cropland_segments_area_ha": 9375.2,
+  "cropland_area_that_is_rice_like_pct": 93.7,
+  "area_ha_by_class_and_landcover": {
+   "burned": {
+    "built area": 0.4,
+    "crops": 1027.9
+   },
+   "harvested, not burned": {
+    "built area": 63.3,
+    "crops": 7759.0
+   },
+   "not rice / unclear": {
+    "built area": 561.1,
+    "crops": 588.4
+   }
+  }
+ }
+}

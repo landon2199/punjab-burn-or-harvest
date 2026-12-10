@@ -1,0 +1,21 @@
+{
+ "n_labelled": 53,
+ "n_cannot_tell": 7,
+ "mapped_burned_labelled_burned": "29 / 29",
+ "mapped_harvested_labelled_burned": "5 / 24",
+ "auc": {
+  "SWIR1 (B11)": 0.012,
+  "NBR2 (B11-B12)/(B11+B12)": 0.311,
+  "NDVI": 0.2,
+  "NBR (B08-B12)/(B08+B12)": 0.294,
+  "BAI 1/((0.1-red)^2+(0.06-NIR)^2)": 0.967,
+  "NIR/SWIR1": 0.314,
+  "SWIR2 (B12)": 0.028,
+  "visible mean (B02-B04)": 0.175,
+  "lasting BAI (15-40 d after harvest)": 0.779,
+  "lasting NBR (15-40 d after harvest)": 0.407,
+  "lasting B08 (15-40 d after harvest)": 0.22
+ },
+ "best_swir1_line": 0.205,
+ "youden_j": 0.865
+}
