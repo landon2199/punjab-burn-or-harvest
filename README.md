@@ -7,7 +7,7 @@ result with NASA FIRMS VIIRS active fires.
 **Block:** 588,460-598,460 E, 3,328,910-3,338,910 N, UTM 43N (EPSG:32643); centre 75.97 E, 30.13 N.
 
 ## Result
-About 30 % of the rice land in the block (roughly 2,700 of 8,850 ha; plausible range 20 to 47 %) burned its straw after
+About 30 % of the rice land in the block (roughly 2,650 of 8,850 ha; plausible range 20 to 47 %) burned its straw after
 the 2025 harvest. Sentinel-2 saw fresh char directly on 1,223 field segments (1,028 ha, 12 % of rice land), a minimum
 because char lasts a day or two and clear images come every few days. A blind visual check of 60 random segments (30 per
 mapped class) found 29 of 29 judgeable mapped-burned segments burned and 5 of 24 mapped harvested-only segments burned;
